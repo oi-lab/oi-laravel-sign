@@ -11,7 +11,6 @@ use Illuminate\Support\ServiceProvider;
 use InvalidArgumentException;
 use OiLab\OiLaravelSign\Console\Commands\ExpireSignaturesCommand;
 use OiLab\OiLaravelSign\Console\Commands\ExportEvidenceCommand;
-use OiLab\OiLaravelSign\Console\Commands\InstallAiSkillCommand;
 use OiLab\OiLaravelSign\Console\Commands\MakeCertificateCommand;
 use OiLab\OiLaravelSign\Console\Commands\VerifySignatureCommand;
 use OiLab\OiLaravelSign\Contracts\PdfSealer;
@@ -66,7 +65,6 @@ class OiLaravelSignServiceProvider extends ServiceProvider
 
         if ($this->app->runningInConsole()) {
             $this->commands([
-                InstallAiSkillCommand::class,
                 ExpireSignaturesCommand::class,
                 ExportEvidenceCommand::class,
                 VerifySignatureCommand::class,

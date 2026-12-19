@@ -13,5 +13,8 @@ The package ships an AI skill describing its contract, actions, events and rules
 php artisan oi:skills oilab-laravel-sign --project
 ```
 
+`oi:skills` comes from `oi-lab/oi-laravel-development`, which discovers the skill of
+every installed oi-lab package.
+
 It is synced from `resources/stubs/ai-skill.md` into `.claude/skills/` and `.junie/skills/` on every
 `composer install`.

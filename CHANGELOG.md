@@ -5,6 +5,16 @@ All notable changes to `oi-lab/oi-laravel-sign` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-19
+
+### Removed
+
+- `php artisan oi:install-ai-skill` is gone. Many oi-lab packages declared a
+  command of that very name, and Laravel keeps only the last one registered:
+  in an application with several of them, the command installed another
+  package's skill. Install the skill with `php artisan oi:skills oilab-laravel-sign --project`
+  from `oi-lab/oi-laravel-development`, which discovers every oi-lab skill.
+
 ## [1.0.0] - 2026-10-20
 
 ### Added

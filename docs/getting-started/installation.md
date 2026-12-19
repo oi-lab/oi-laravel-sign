@@ -42,3 +42,6 @@ In production, use a seal certificate issued by a trusted authority — see [Sea
 ```bash
 php artisan oi:skills oilab-laravel-sign --project
 ```
+
+`oi:skills` comes from `oi-lab/oi-laravel-development`, which discovers the skill of
+every installed oi-lab package.

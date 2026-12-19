@@ -205,6 +205,9 @@ This package ships an AI skill teaching assistants how to use it. Install it in 
 php artisan oi:skills oilab-laravel-sign --project
 ```
 
+`oi:skills` comes from `oi-lab/oi-laravel-development`, which discovers the skill of
+every installed oi-lab package.
+
 ## Testing
 
 ```bash
